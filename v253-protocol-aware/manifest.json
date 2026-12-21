@@ -1,0 +1,8 @@
+{
+ "version": "2.53",
+ "note": "v2.53 全覆盖巡检后修复：识别 .url 协议唤起(steam://...)，单次 Shell 请求取代 6 次无效级联(36s→~2.4s)；协议项不计入成功率分母且不虚报已运行；回执加 requested/judgeable/protocol；覆盖率口径区分可判定应用/协议唤起/安全边界需人工项；算力画像加 judgeable_apps/protocol_apps",
+ "files": {
+  "pet_launcher.py": "840f7faee997149d91bfa9d1b1eb2287c4e9d53fdb9fa11f7ecc8896022202b9",
+  "pet_broker.py": "a32f625c78d99a68d95d056988df0a47beddb5f23e0a96666c7a354cbc89d582"
+ }
+}
