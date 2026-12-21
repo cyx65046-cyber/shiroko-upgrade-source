@@ -1,0 +1,10 @@
+{
+ "version": "2.44",
+ "note": "新增圣诞礼装(第8套+专属配件,圣诞周自动穿)；桌宠脚底锁死地面线(启动/漫游/点击/拖动/缩放)、面板正面立绘去掉上下浮动与浮空大阴影",
+ "files": {
+  "pet_art.py": "e7a44c0d2ccff56248a602928c8dbb463831d20f46e20215fd7d29e6c0424794",
+  "白毛酱桌宠.py": "a7a6c6dd6e35fad27cfb7d0246a946c4ab0bf6780215868f7662dacbe3cd0886",
+  "白毛酱桌宠.html": "3e3e013c92208a58bca40aa706ab3046794fdcf65e0fcf3eb3d0338303f7ba39",
+  "installer.py": "c7fe81c009ae52c062747b302e13d3144ef2113c146d0b941cc29a6463effd93"
+ }
+}
