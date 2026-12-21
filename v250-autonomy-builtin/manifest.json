@@ -1,0 +1,13 @@
+{
+ "version": "2.50",
+ "note": "v2.50 内建受限自愈引擎(pet_autonomy: 观测/诊断/从已签名包自主应用/复验/回滚/审计; server 启动常驻线程; guardian wake 兜底); 中介做厚(分应用台账 app_stats/自适应选路/指数退避/证据回执); 本地主链路固化与算力画像; installer 2.50",
+ "files": {
+  "pet_launcher.py": "96451fca964daaa52df745a239bc1715f66ade08fa388cca79deb12e89c2bae9",
+  "pet_broker.py": "dbaf2a454d1491af00232dfc44a95fec93e056b395db688df2bc37560e9fed2a",
+  "pet_autonomy.py": "b77d8d80ee152248b6d753f2ae9f1daf7843aaaedae11aaf639463f5e7492ff7",
+  "guardian.py": "38bc1741143bed32218130753d801369fc6757dd002f08614b7b95b36877b2c8",
+  "server.py": "a762ff47eda7c55301cb79e2a024ace82bfbe2a41b846903b53acebc1088a59d",
+  "installer.py": "f99b4df0270e2eb209d9ce623c44a2bc504676bdf6dc0fb3907948c9fab427fc",
+  "pet_upgrader.py": "01277bc212c3e7a32c45062a8215431a675c02b77a5718f0b2cd41a461a1f13f"
+ }
+}
