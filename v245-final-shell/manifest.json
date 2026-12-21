@@ -1,0 +1,10 @@
+{
+ "version": "2.45",
+ "note": "启动链路彻底重构：常驻代理不再派生任何子进程，ShellExecuteW 交桌面Shell启动；窗口存在+激活纳入存活判定(修假失败40s狂试)；launch_result.json 真实结果回执；后端spawn补齐DETACHED_PROCESS；圣诞帽改为挺立锥形",
+ "files": {
+  "pet_launcher.py": "6c33240d33bc585dfaa6fec9574d0f4f15632e00f4b67100b8a77f780af9b394",
+  "server.py": "0629c7afc5c56c052eacd00d28de7fddadb0bc7122b9d0461968760b32e544d1",
+  "pet_art.py": "a7bd3ffd8372134f373bde79010b26f13ea32713e35c00fc008644f5f8a5821b",
+  "installer.py": "9d29ee2047070bf8283fc4f82a6422ec6f671cade4780fd0ad97bb46672d9cb0"
+ }
+}
