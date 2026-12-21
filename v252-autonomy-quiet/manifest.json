@@ -1,0 +1,8 @@
+{
+ "version": "2.52",
+ "note": "v2.52 核心文件升级(须人工确认)：自治诊断加版本门，历史低版本包不再每轮重复提请确认；installer 2.52",
+ "files": {
+  "pet_autonomy.py": "bcef109f135ac967454928aad152726f6fca8f78e22a318deb437ee211de4cd1",
+  "installer.py": "012ebc06d6500f50a44b2e9e9ffa9f86d32ae2dd7a855578c9fe03f01b8d0722"
+ }
+}
