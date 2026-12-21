@@ -1,0 +1,7 @@
+{
+ "version": "2.51",
+ "note": "v2.51 低风险补丁：write_result 的 t0 由 consume 显式传入，修复证据回执 NameError；用于验证自治引擎自主应用升级包",
+ "files": {
+  "pet_launcher.py": "d7a5d2c678f80e0bd7a96c0945f4bb30a3b767b55f61904ccc7a9263bdc154f3"
+ }
+}
