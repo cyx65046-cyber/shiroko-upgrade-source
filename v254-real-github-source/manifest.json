@@ -1,0 +1,8 @@
+{
+ "version": "2.54",
+ "note": "v2.54 真实 GitHub 升级源打通：_api 三级传输回退(direct→inherited→curl)解决后端继承旧代理导致的 SSL UNEXPECTED_EOF；check 报 transport；真实 api.github.com 仓库/目录自检；installer 2.54",
+ "files": {
+  "pet_github.py": "9634253053df3a9420ec8be9f8861be7a58d6da67ade1d4b3a944df863940c4f",
+  "installer.py": "b40b58b33da03bf283c511bee309178a75323d3612cfdc9d5e8fac0b674bf583"
+ }
+}
