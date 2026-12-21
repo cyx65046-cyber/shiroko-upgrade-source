@@ -1,0 +1,11 @@
+{
+ "version": "2.43",
+ "note": "常驻代理委托一次性新鲜进程启动(实测2.7s真拉起)+级联通道/PID差分/延迟重试；后端稳定窗口拉长/诊断分桶/去虚报；语音条12s→60s",
+ "files": {
+  "pet_launcher.py": "4272770c2d0e5dcff49062c6c6e226c3fefe59b76931a0abc16da7cc94a1de55",
+  "server.py": "016f10ebdf293cff66e21e4a743cf1ac92e12039e1cf721660167e9c07813be6",
+  "pet_ear.py": "5a5a05c4d57195e244583acd348d405f5cab54c1fa4099e63f49fa9fd706f555",
+  "白毛酱桌宠.html": "d91ffc164f8eff5b215ed28be81cc50dbb39de4b20398dabd63a21c2f0ed975d",
+  "installer.py": "c21e83010fd57b0ea8b89e1b8753ff2de57b1d1ac0241d79944f614162d153d3"
+ }
+}
