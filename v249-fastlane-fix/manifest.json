@@ -1,0 +1,10 @@
+{
+ "version": "2.49",
+ "note": "v2.49 补丁：快速通道全部命中时跳过空集的 2.5s 稳定复查，唤起已开应用由 2.7s 降到 <0.3s；保留冷启动级联与效率统计",
+ "files": {
+  "pet_launcher.py": "58360542eb1d60530485dba81f512df87b676b3b867f12988022d7e8af5595fd",
+  "pet_broker.py": "150f9a426f75e0a5d308c928798a1792a91d7086bd06d1e93ff5ba1f5106f488",
+  "guardian.py": "e9600d41328960fc2ec64bdf858325d5701c26a1b89b939275e6cadb9f9e80da",
+  "installer.py": "c5be24ea78e5143ae653982b00c5a6dc513a5d1ccb73331cd6a3b7df17bd896a"
+ }
+}
